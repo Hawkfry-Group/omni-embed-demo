@@ -6,6 +6,7 @@ This is a simple web app built with Node.js and Next.js to demonstrate how Omni 
 
 > Development-only demo: this repository is a local reference app for learning and testing Omni embeds. It is not intended to be deployed to production as-is.
 
+- **Node.js requirement**: Use Node.js 22.12+ on the 22.x line, or Node.js 24 or later.
 - **Node.js app**: Handles web pages, API routes, and running the app locally.
 - **Omni SDK integration**: Securely generates unique analytics links for each user using the official Omni SDK. **All sensitive logic and secrets are kept server-side; only signed URLs are sent to the client.**
 

@@ -1,7 +1,7 @@
 # Repository Guidelines
 
 ## Project Structure & Module Organization
-This repository is a small Next.js 14 demo for secure Omni embeds. Application pages and API routes live in `src/pages`, including the server-side signed URL endpoint at `src/pages/api/embed-url.ts`. Reusable UI lives in `src/components`, Omni SDK wrappers live in `src/lib`, shared types live in `src/types`, and global styles live in `src/styles`. Static assets such as `logo.png` and screenshots are stored in `public/`.
+This repository is a small Next.js 15 demo for secure Omni embeds. Application pages and API routes live in `src/pages`, including the server-side signed URL endpoint at `src/pages/api/embed-url.ts`. Reusable UI lives in `src/components`, Omni SDK wrappers live in `src/lib`, shared types live in `src/types`, and global styles live in `src/styles`. Static assets such as `logo.png` and screenshots are stored in `public/`.
 
 ## Build, Test, and Development Commands
 Use `npm install` to install dependencies. Use `npm run dev` to start the local app at `http://localhost:3000`. Use `npm run build` to create a production build, `npm run start` to serve that build, and `npm run lint` to run the Next.js ESLint checks. For environment troubleshooting during local development, `curl http://localhost:3000/api/test-env` verifies server-side config wiring.
